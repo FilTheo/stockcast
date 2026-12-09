@@ -154,10 +154,11 @@ The [Quickstart](get-started/quickstart.md) walks through each of these lines.
 
 ## About
 
-Stockcast is maintained by our team at the Predictive AI and Digital Shift
-(PADS) research group, VIVES University of Applied Sciences.
+Stockcast is created and maintained by [Filotas Theodosiou](https://filotastheodosiou.com/)
+at the Predictive AI and Digital Shift (PADS) research group, VIVES University
+of Applied Sciences.
 
-[:octicons-arrow-right-24: Read more](https://filtheo.github.io/)
+[:octicons-arrow-right-24: Read more](https://filotastheodosiou.com/)
 
 ## Citation
 

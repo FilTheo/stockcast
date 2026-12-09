@@ -1,5 +1,5 @@
 site_name: Stockcast
-site_url: https://filtheo.github.io/stockcast/
+site_url: https://filotastheodosiou.com/stockcast/
 site_description: Turn forecasts into inventory decisions you can simulate, inspect, and evaluate.
 site_author: Filotas Theodosiou
 repo_url: https://github.com/FilTheo/stockcast
@@ -52,7 +52,7 @@ extra:
       link: https://github.com/FilTheo/stockcast
       name: Stockcast on GitHub
     - icon: fontawesome/solid/globe
-      link: https://filtheo.github.io/
+      link: https://filotastheodosiou.com/
       name: Filotas Theodosiou
 
 extra_css:

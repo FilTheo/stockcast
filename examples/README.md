@@ -2,7 +2,7 @@
 
 Twenty-four runnable notebooks, from a first simulation to multi-supplier,
 perishable, and production workflows. Each one is also rendered, with its
-outputs, on the [Examples](https://filtheo.github.io/stockcast/tutorials/)
+outputs, on the [Examples](https://filotastheodosiou.com/stockcast/tutorials/)
 page of the documentation, which lists what every notebook teaches and the
 building blocks it uses.
 

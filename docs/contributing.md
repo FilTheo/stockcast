@@ -2,7 +2,7 @@
 
 Contributions are welcome, from typo fixes to new building blocks. Open an
 issue or pull request on the [GitHub repository](https://github.com/FilTheo/stockcast).
-Stockcast is maintained by [Filotas Theodosiou](https://filtheo.github.io/)
+Stockcast is maintained by [Filotas Theodosiou](https://filotastheodosiou.com/)
 at the PADS research group, VIVES University of Applied Sciences.
 
 ## Development setup

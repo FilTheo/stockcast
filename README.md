@@ -16,11 +16,11 @@
 </p>
 
 <p align="center">
-  <a href="https://filtheo.github.io/stockcast/">Documentation</a> ·
-  <a href="https://filtheo.github.io/stockcast/get-started/quickstart/">Quickstart</a> ·
-  <a href="https://filtheo.github.io/stockcast/get-started/philosophy/">Philosophy</a> ·
-  <a href="https://filtheo.github.io/stockcast/tutorials/">Examples</a> ·
-  <a href="https://filtheo.github.io/stockcast/reference/">API</a>
+  <a href="https://filotastheodosiou.com/stockcast/">Documentation</a> ·
+  <a href="https://filotastheodosiou.com/stockcast/get-started/quickstart/">Quickstart</a> ·
+  <a href="https://filotastheodosiou.com/stockcast/get-started/philosophy/">Philosophy</a> ·
+  <a href="https://filotastheodosiou.com/stockcast/tutorials/">Examples</a> ·
+  <a href="https://filotastheodosiou.com/stockcast/reference/">API</a>
 </p>
 
 A forecast is not a decision. Its real value depends on the downstream choices
@@ -38,7 +38,7 @@ Inspired by PyTorch-style libraries, it is built from Lego-like pieces that
 snap onto one engine. Each piece is a class you can subclass and adjust.
 
 Stockcast is developed and maintained by
-[Filotas Theodosiou](https://filtheo.github.io/) at the Predictive AI and
+[Filotas Theodosiou](https://filotastheodosiou.com/) at the Predictive AI and
 Digital Shift (PADS) research group, VIVES University of Applied Sciences.
 
 ## Install
@@ -105,15 +105,15 @@ InventoryEvaluator().fit(result).evaluate([fill_rate, avg_on_hand]).round(2)
 
 `result.to_event_frame()` holds the full record: one checked row per SKU and
 day, with every receipt, order, sale, and shortage. The
-[Quickstart](https://filtheo.github.io/stockcast/get-started/quickstart/)
+[Quickstart](https://filotastheodosiou.com/stockcast/get-started/quickstart/)
 builds the forecast from past sales, and
-[Walkthrough step 3](https://filtheo.github.io/stockcast/learn/03-forecast-targets/)
+[Walkthrough step 3](https://filotastheodosiou.com/stockcast/learn/03-forecast-targets/)
 shows orders that must cover a lead time.
 
 ## Core principles
 
 Stockcast is built on seven principles. Our
-[Philosophy](https://filtheo.github.io/stockcast/get-started/philosophy/)
+[Philosophy](https://filotastheodosiou.com/stockcast/get-started/philosophy/)
 explains each one, with the research behind it.
 
 1. **The interface between forecasting and inventory is the target.** An
@@ -143,14 +143,14 @@ explains each one, with the research behind it.
 **Research: backtest and compare.** For researchers and analysts who measure
 forecasts by the decisions they lead to. Compare policies, forecasting models,
 lead times, suppliers, and shelf-life rules on identical demand.
-[Compare scenarios](https://filtheo.github.io/stockcast/learn/08-compare/).
+[Compare scenarios](https://filotastheodosiou.com/stockcast/learn/08-compare/).
 
 ![Candidates A and B run on the same demand and starting stock, then you compare the results](https://raw.githubusercontent.com/FilTheo/stockcast/main/docs/assets/diagrams/compare.svg)
 
 **Production: run the chosen policy every period.** For engineers who put the
 chosen policy behind a periodic job: load stock, refresh the forecast, compute
 orders with the supplier's rules, and save the state.
-[From backtest to production](https://filtheo.github.io/stockcast/learn/09-production/).
+[From backtest to production](https://filotastheodosiou.com/stockcast/learn/09-production/).
 
 ![The production loop: sales and deliveries update the stock, a fresh forecast and your policy give the orders to send](https://raw.githubusercontent.com/FilTheo/stockcast/main/docs/assets/diagrams/production-loop.svg)
 
@@ -161,19 +161,19 @@ with any number of SKUs and suppliers, in discrete periods.
 
 ## Learn more
 
-- [Walkthrough](https://filtheo.github.io/stockcast/learn/): nine short
+- [Walkthrough](https://filotastheodosiou.com/stockcast/learn/): nine short
   steps, from inventory state to a production job.
-- [Guide](https://filtheo.github.io/stockcast/user-guide/): the theory and
+- [Guide](https://filotastheodosiou.com/stockcast/user-guide/): the theory and
   options of every building block, plus task recipes.
-- [Examples](https://filtheo.github.io/stockcast/tutorials/): 24 runnable
+- [Examples](https://filotastheodosiou.com/stockcast/tutorials/): 24 runnable
   notebooks, from a first simulation to multi-supplier, perishable, and
   production workflows. Good starting points:
   [first simulation](https://github.com/FilTheo/stockcast/blob/main/examples/notebooks/02_first_engine_simulation.ipynb),
   [forecast to order](https://github.com/FilTheo/stockcast/blob/main/examples/notebooks/04_forecast_to_inventory_integration.ipynb),
   [fair comparisons](https://github.com/FilTheo/stockcast/blob/main/examples/notebooks/06_fair_forecast_and_policy_comparisons.ipynb).
-- [API reference](https://filtheo.github.io/stockcast/reference/): every public
+- [API reference](https://filotastheodosiou.com/stockcast/reference/): every public
   class and function.
-- [Release notes](https://filtheo.github.io/stockcast/release-notes/): what
+- [Release notes](https://filotastheodosiou.com/stockcast/release-notes/): what
   changed in each version.
 
 ## Citation
@@ -193,14 +193,14 @@ Questions, bugs, and ideas are welcome on
 [GitHub Issues](https://github.com/FilTheo/stockcast/issues). For a bug,
 include a small example and the run manifest (`result.run_manifest`), which
 records the versions and settings behind a result. See the
-[contributing guide](https://filtheo.github.io/stockcast/contributing/) for
+[contributing guide](https://filotastheodosiou.com/stockcast/contributing/) for
 the development setup.
 
 ## About
 
-Stockcast is maintained by our team at the Predictive AI and Digital Shift
-(PADS) research group, VIVES University of Applied Sciences.
-[Read more](https://filtheo.github.io/).
+Stockcast is created and maintained by
+[Filotas Theodosiou](https://filotastheodosiou.com/) at the Predictive AI and
+Digital Shift (PADS) research group, VIVES University of Applied Sciences.
 
 ## License
 

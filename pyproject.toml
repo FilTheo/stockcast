@@ -10,7 +10,18 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
-keywords = ["inventory", "replenishment", "simulation", "forecasting", "pandas"]
+keywords = [
+    "inventory",
+    "inventory-optimization",
+    "replenishment",
+    "simulation",
+    "forecasting",
+    "demand-forecasting",
+    "probabilistic-forecasting",
+    "supply-chain",
+    "decision-systems",
+    "pandas",
+]
 authors = [
     { name = "Filotas Theodosiou" },
 ]
@@ -39,7 +50,8 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/FilTheo/stockcast"
-Documentation = "https://filtheo.github.io/stockcast/"
+Documentation = "https://filotastheodosiou.com/stockcast/"
+Author = "https://filotastheodosiou.com/"
 Source = "https://github.com/FilTheo/stockcast"
 Issues = "https://github.com/FilTheo/stockcast/issues"
 

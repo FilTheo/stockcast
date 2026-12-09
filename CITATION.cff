@@ -6,12 +6,13 @@ authors:
   - family-names: Theodosiou
     given-names: Filotas
     affiliation: "Predictive AI and Digital Shift (PADS) research group, VIVES University of Applied Sciences"
-    website: "https://filtheo.github.io/"
+    orcid: "https://orcid.org/0000-0003-4348-2292"
+    website: "https://filotastheodosiou.com/"
 version: 0.2.0
 date-released: 2026-10-12
 license: Apache-2.0
 repository-code: "https://github.com/FilTheo/stockcast"
-url: "https://filtheo.github.io/stockcast/"
+url: "https://filotastheodosiou.com/stockcast/"
 keywords:
   - inventory management
   - forecasting
